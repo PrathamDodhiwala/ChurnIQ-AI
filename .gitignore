@@ -1,0 +1,11 @@
+# Trained models are rebuilt on setup (python train_model.py), never committed
+*.pkl
+*.joblib
+artifacts/
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
